@@ -4,4 +4,4 @@ The Hash Campaign Legacy game.
 >
 > After a few days, [Hash Campaign 1](https://github.com/hash-campaign) is end of support.
 >
-> The app and CHM file is in Releases.
+> The app is in Releases.
